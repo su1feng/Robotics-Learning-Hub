@@ -1,0 +1,24 @@
+# Upstream repositories: keep local clones out of this repository.
+/AimRT/
+/Panthera-HT_ROS2/
+/navigation2/
+/opennav_coverage/
+/opennav_docking/
+/ros-mcp-server/
+/ros2_control_demos/
+/unitree_mujoco/
+/unitree_ros2/
+/unitree_sdk2/
+
+# Local credentials and environment files.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs and editor-specific settings.
+*.log
+.idea/
+.vscode/
+.DS_Store
