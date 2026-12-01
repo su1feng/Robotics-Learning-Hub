@@ -1,24 +1,18 @@
-# Upstream repositories: keep local clones out of this repository.
-/AimRT/
-/Panthera-HT_ROS2/
-/navigation2/
-/opennav_coverage/
-/opennav_docking/
-/ros-mcp-server/
-/ros2_control_demos/
-/unitree_mujoco/
-/unitree_ros2/
-/unitree_sdk2/
+# Cloned upstream robotics repositories (ignored from git upload)
+AimRT/
+rmw_zenoh/
+ros2_control/
+brainco_hand_ros2/
+ros2_control_demos/
 
-# Local credentials and environment files.
-.env
-.env.*
-!.env.example
-*.pem
-*.key
-
-# Logs and editor-specific settings.
-*.log
-.idea/
+# Build & ROS2 colcon artifacts
+build/
+install/
+log/
+*.o
+*.a
+*.so
+*.pyc
+__pycache__/
 .vscode/
-.DS_Store
+.idea/
